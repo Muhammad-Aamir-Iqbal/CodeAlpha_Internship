@@ -1,0 +1,6 @@
+ID|TaskName|Description|Status
+1|Buy Groceries|Buy milk, eggs and bread|P
+2|Assignment|Complete DLD lab report|C
+3|Workout|Go to gym for 1 hour|P
+4|Project|Work on ToDo List project|P
+5|Call Friend|Call Ali in evening|C
